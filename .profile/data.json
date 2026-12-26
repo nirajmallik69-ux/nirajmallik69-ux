@@ -1,32 +1,36 @@
 {
- "key": "e23112ee",
- "stars": 0,
- "contributions": 66,
- "repos": 8,
+ "key": "af1daea9",
+ "stars": 1,
+ "contributions": 794,
+ "repos": 9,
  "followers": 7,
  "languages": [
   [
-   "HTML",
-   66031
+   "JavaScript",
+   860442
+  ],
+  [
+   "TypeScript",
+   112227
   ],
   [
    "CSS",
-   29679
+   106114
   ],
   [
-   "JavaScript",
-   10213
+   "HTML",
+   68539
   ]
  ],
  "days": [
   [
    {
-    "c": 0,
+    "c": 18,
     "day": 6,
     "today": false
    },
    {
-    "c": 0,
+    "c": 14,
     "day": 7,
     "today": false
    },
@@ -125,15 +129,15 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 6,
     "day": 26,
     "today": true
    }
   ]
  ],
  "streak": {
-  "current": 0,
-  "longest": 3
+  "current": 1,
+  "longest": 8
  },
  "pins": [
   {
@@ -165,6 +169,15 @@
   }
  ],
  "all": [
+  {
+   "name": "Campus-Code",
+   "url": "https://github.com/nirajmallik69-ux/Campus-Code",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
   {
    "name": "nirajmallik69-ux",
    "url": "https://github.com/nirajmallik69-ux/nirajmallik69-ux",
