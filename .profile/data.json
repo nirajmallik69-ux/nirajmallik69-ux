@@ -1,25 +1,25 @@
 {
- "key": "af1daea9",
- "stars": 1,
- "contributions": 794,
+ "key": "2eeb95ab",
+ "stars": 3,
+ "contributions": 803,
  "repos": 9,
  "followers": 7,
  "languages": [
   [
    "JavaScript",
-   860442
+   875500
   ],
   [
    "TypeScript",
-   112227
+   112222
   ],
   [
    "CSS",
-   106114
+   107606
   ],
   [
    "HTML",
-   68539
+   68535
   ]
  ],
  "days": [
@@ -129,7 +129,7 @@
     "today": false
    },
    {
-    "c": 6,
+    "c": 15,
     "day": 26,
     "today": true
    }
@@ -141,30 +141,12 @@
  },
  "pins": [
   {
-   "name": "pokemon1",
-   "url": "https://github.com/nirajmallik69-ux/pokemon1",
+   "name": "Campus-Code",
+   "url": "https://github.com/nirajmallik69-ux/Campus-Code",
    "text": "",
    "fork": false,
-   "stars": 0,
-   "language": "CSS",
-   "topics": []
-  },
-  {
-   "name": "Speedometer",
-   "url": "https://github.com/nirajmallik69-ux/Speedometer",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "HTML",
-   "topics": []
-  },
-  {
-   "name": "webdev-second",
-   "url": "https://github.com/nirajmallik69-ux/webdev-second",
-   "text": "My second Project of web development",
-   "fork": false,
-   "stars": 0,
-   "language": "HTML",
+   "stars": 3,
+   "language": "JavaScript",
    "topics": []
   }
  ],
@@ -174,7 +156,7 @@
    "url": "https://github.com/nirajmallik69-ux/Campus-Code",
    "text": "",
    "fork": false,
-   "stars": 1,
+   "stars": 3,
    "language": "JavaScript",
    "topics": []
   },
