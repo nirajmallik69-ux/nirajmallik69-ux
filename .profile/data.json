@@ -1,17 +1,17 @@
 {
- "key": "64202458",
- "stars": 5,
- "contributions": 835,
- "repos": 10,
+ "key": "c2466fd5",
+ "stars": 6,
+ "contributions": 851,
+ "repos": 11,
  "followers": 7,
  "languages": [
   [
    "JavaScript",
-   1680963
+   1000318
   ],
   [
    "CSS",
-   149201
+   159414
   ],
   [
    "TypeScript",
@@ -19,7 +19,7 @@
   ],
   [
    "HTML",
-   81667
+   82059
   ]
  ],
  "days": [
@@ -119,7 +119,7 @@
     "today": false
    },
    {
-    "c": 20,
+    "c": 36,
     "day": 31,
     "today": true
    },
@@ -137,7 +137,7 @@
    "url": "https://github.com/nirajmallik69-ux/Campus-Code",
    "text": "",
    "fork": false,
-   "stars": 4,
+   "stars": 5,
    "language": "JavaScript",
    "topics": []
   }
@@ -148,17 +148,34 @@
    "url": "https://github.com/nirajmallik69-ux/Campus-Code",
    "text": "",
    "fork": false,
-   "stars": 4,
+   "stars": 5,
    "language": "JavaScript",
    "topics": []
   },
   {
    "name": "aftermove",
    "url": "https://github.com/nirajmallik69-ux/aftermove",
-   "text": "Unlimited browser-based chess game reviews with Chess.com imports, PGN replay and Stockfish analysis.",
+   "text": "Review unlimited completed games from Chess.com, Lichess or PGN. Full Stockfish 19 runs in your browser, with opening recognition, move grades and mobile replay.",
    "fork": false,
    "stars": 1,
    "language": "JavaScript",
+   "topics": [
+    "chess",
+    "chess-analysis",
+    "javascript",
+    "lichess",
+    "pgn",
+    "stockfish",
+    "webassembly"
+   ]
+  },
+  {
+   "name": "chessground",
+   "url": "https://github.com/nirajmallik69-ux/chessground",
+   "text": "Mobile/Web chess UI for lichess.org",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
    "topics": []
   },
   {
